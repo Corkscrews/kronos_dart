@@ -1,0 +1,15 @@
+# .pubignore replaces .gitignore for pub, so repeat what matters.
+.DS_Store
+.dart_tool/
+.github/
+.idea/
+*.iml
+build/
+coverage/
+docs/
+Makefile
+example/android/
+example/ios/
+example/test/
+example/pubspec.lock
+example/*.iml

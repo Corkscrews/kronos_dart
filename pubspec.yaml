@@ -1,8 +1,12 @@
 name: kronos_dart
 description: A Dart NTP client and monotonic synchronized clock.
 version: 0.0.1
-license: MIT
-publish_to: none
+repository: https://github.com/Corkscrews/kronos_dart
+issue_tracker: https://github.com/Corkscrews/kronos_dart/issues
+topics:
+  - ntp
+  - time
+  - clock
 
 environment:
   sdk: ^3.7.0

@@ -1,7 +1,9 @@
+@Tags(['network'])
+library;
+
 import 'package:kronos_dart/kronos_dart.dart';
 import 'package:test/test.dart';
 
-@Tags(['network'])
 void main() {
   group('NTP DNS resolver', () {
     test('resolves one IPv4 address', () async {
