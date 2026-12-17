@@ -4,7 +4,7 @@ import 'time/stable_time.dart';
 /// Selects a logical storage namespace for synchronized clock state.
 class TimeStoragePolicy {
   const TimeStoragePolicy() : groupId = null;
-  const TimeStoragePolicy.appGroup(String groupId) : groupId = groupId;
+  const TimeStoragePolicy.appGroup(String this.groupId);
 
   static const standard = TimeStoragePolicy();
 

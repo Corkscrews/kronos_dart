@@ -1,13 +1,23 @@
 # Kronos Dart
 
+[![pub package](https://img.shields.io/pub/v/kronos_dart.svg)](https://pub.dev/packages/kronos_dart)
+
 Kronos Dart is an NTP client library with sub-second precision and a stable
 clock extrapolated from a monotonic timer.
 
 ## Install
 
+Available on [pub.dev](https://pub.dev/packages/kronos_dart):
+
+```sh
+dart pub add kronos_dart
+```
+
+or in `pubspec.yaml`:
+
 ```yaml
 dependencies:
-  kronos_dart: 0.0.1
+  kronos_dart: ^0.0.2
 ```
 
 ## Synchronize
