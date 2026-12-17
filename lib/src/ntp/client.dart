@@ -160,14 +160,16 @@ class NtpClient {
       timeout: options.timeout,
       cancellation: cancellation,
     );
-    if (reply == null || (cancellation?.isCancelled ?? false))
+    if (reply == null || (cancellation?.isCancelled ?? false)) {
       return NtpSampleResult.noReply;
+    }
     return _interpret(reply, ip, options.key);
   }
 
   NtpSampleResult _interpret(NtpReply reply, InternetAddress ip, NtpKey? key) {
-    if (key != null && !NtpPacket.isAuthentic(reply.data, key))
+    if (key != null && !NtpPacket.isAuthentic(reply.data, key)) {
       return NtpSampleResult.noReply;
+    }
     final packet = NtpPacket.tryParse(
       reply.data,
       destinationTime: reply.receivedAt,
