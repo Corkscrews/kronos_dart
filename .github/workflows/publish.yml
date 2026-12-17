@@ -13,8 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: dart-lang/setup-dart@v1
-      - run: dart pub get
+      # example/ is a Flutter app and pub resolves it too, so Flutter must be present.
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - uses: dart-lang/setup-dart@v1 # OIDC token for pub.dev
+      - run: flutter pub get
       - run: dart analyze lib test
       - run: dart test
       - run: dart pub publish --force
