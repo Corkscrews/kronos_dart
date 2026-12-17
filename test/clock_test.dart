@@ -1,9 +1,11 @@
+@Tags(['network'])
+library;
+
 import 'dart:async';
 
 import 'package:kronos_dart/kronos_dart.dart';
 import 'package:test/test.dart';
 
-@Tags(['network'])
 void main() {
   setUp(() {
     Clock.reset();
